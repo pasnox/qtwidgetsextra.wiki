@@ -11,20 +11,20 @@ Here is the list of proposed widgets to be added, just pick one, create a task a
 | QRadioGroup         | A QGroupBox with QRadioButton - See Lazarus Standard                        |         |       |        |
 | QCheckGroup         | A QGroupBox with QCheckBox - See Lazarus Standard                           |         |       |        |
 | QShape              | A widget that draw some standard shape using paths - See Lazarus Additional |         |       |        |
-| QCheckListView      |                                                                             |         |       |        |
-| QStringTableView    |                                                                             |         |       |        |
-| QColorComboBox      |                                                                             |         |       |        |
-| QColorListView      |                                                                             |         |       |        |
-| QValueListEditor    |                                                                             |         |       |        |
-| QUpDownButton       |                                                                             |         |       |        |
-|                     |                                                                             |         |       |        |
-|                     |                                                                             |         |       |        |
-|                     |                                                                             |         |       |        |
-|                     |                                                                             |         |       |        |
-|                     |                                                                             |         |       |        |
-|                     |                                                                             |         |       |        |
-|                     |                                                                             |         |       |        |
-|                     |                                                                             |         |       |        |
+| QCheckListView      | To be confirmed ?                                                           |         |       |        |
+| QCheckTreeView      | To be confirmed ?                                                           |         |       |        |
+| QColorComboBox      | A QComboBox allowing to select user defined colors                          |         |       |        |
+| QColorListView      | A QListView allowing to select user defined colors                          |         |       |        |
+| QValueListEditor    | A QTreeView/QTableView with a pair of key/value editor                      |         |       |        |
+| QUpDownButton       | A widget having up and down buttons (or left and right)                     |         |       |        |
+| QFindDialog         | A QDialog suitable for searching in QTextDocument                           |         |       |        |
+| QReplaceDialog      | A QDialog suitable for searching and replacing in QTextDocument             |         |       |        |
+| QColorButton        | A QPushButton for select a color from a QColorDialog                        |         |       |        |
+| QLineEditButton     | A QLineEdit having a button on its right (or left)                          |         |       |        |
+| QFileSystemListView | A QListView with a QFileSystemModel                                         |         |       |        |
+| QFileSystemTreeView | A QTreeView with a QFileSystemModel                                         |         |       |        |
+| QBarChart           | To be confirmed (using third party charts lib) ?                            |         |       |        |
+| QSynEdit            | Text editor with synthax highlighting - QodeEdit ? :)                       |         |       |        |
 |                     |                                                                             |         |       |        |
 |                     |                                                                             |         |       |        |
 |                     |                                                                             |         |       |        |
