@@ -8,8 +8,8 @@ Here is the list of proposed widgets to be added, just pick one, create a task a
 | QOpenFolderLineEdit | A line edit with a tool button that allow to choose an existing folder      | 0.1.0   | Done  | PasNox |
 | QSaveFileButton     | A tool button that allow to choose a saving file                            | 0.1.0   | Done  | PasNox |
 | QSaveFileLineEdit   | A line edit with a tool button that allow to choose a saving file           | 0.1.0   | Done  | PasNox |
-| QRadioGroup         | A QGroupBox with QRadioButton - See Lazarus Standard                        |         | WIP   |Schoumi |
-| QCheckGroup         | A QGroupBox with QCheckBox - See Lazarus Standard                           |         | WIP   |Schoumi |
+| QRadioGroup         | A QGroupBox with QRadioButton - See Lazarus Standard                        |         | WIP   |PasNox test |
+| QCheckGroup         | A QGroupBox with QCheckBox - See Lazarus Standard                           |         | WIP   |PasNox test |
 | QShape              | A widget that draw some standard shape using paths - See Lazarus Additional |         |       |        |
 | QCheckListView      | To be confirmed ?                                                           |         |       |        |
 | QCheckTreeView      | To be confirmed ?                                                           |         |       |        |
