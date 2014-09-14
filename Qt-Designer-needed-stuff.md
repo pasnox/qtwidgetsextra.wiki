@@ -6,4 +6,4 @@ Here is the noted points to be worked:
 - Make QColor::NameFormat a Q_ENUMS.
 - Create a QPen property editor.
 - Create a QMargins property editor.
-- Make QDir::Filters a Q_ENUMS.
+- Make QDir::Filters a Q_FLAGS.
