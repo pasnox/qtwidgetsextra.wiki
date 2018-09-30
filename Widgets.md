@@ -36,3 +36,6 @@ Simply copy the table from selecting the html table (in read mode, not edit mode
 | QDriveListView | A list view listing available mount points |  |  |  |
 |  |  |  |  |  |
 |  |  |  |  |  |
+
+3rdparty ideas
+http://www.commontk.org/index.php/Documentation/WidgetPlans
