@@ -13,9 +13,8 @@ Simply copy the table from selecting the html table (in read mode, not edit mode
 | QOpenFolderLineEdit | A line edit with a tool button that allow to choose an existing folder | 0.1.0 | Done | PasNox |
 | QSaveFileButton | A tool button that allow to choose a saving file | 0.1.0 | Done | PasNox |
 | QSaveFileLineEdit | A line edit with a tool button that allow to choose a saving file | 0.1.0 | Done | PasNox |
-| QRadioGroup | A QGroupBox with QRadioButton - See Lazarus Standard | 0.1.0 | WIP | Schoumi |
-| QCheckGroup | A QGroupBox with QCheckBox - See Lazarus Standard | 0.1.0 | WIP | Schoumi |
-| QShape | A widget that draw some standard shape using paths - See Lazarus Additional | 0.10 | Done | PasNox |
+| QButtonGroupBox | A QGroupBox with checkable buttons - See Lazarus Standard | 0.1.0 | Done | Schoumi / PasNox |
+| QShape | A widget that draw some standard shape using paths - See Lazarus Additional | 0.1.0 | Done | PasNox |
 | QCheckListView | To be confirmed ? |  |  |  |
 | QCheckTreeView | To be confirmed ? |  |  |  |
 | QColorComboBox | A QComboBox allowing to select user defined colors | 0.1.0 | Done | PasNox |
